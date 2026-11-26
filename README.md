@@ -81,7 +81,7 @@ Requirements:
   dependency; not redistributed with this repository)
 
 ```bash
-git clone <this-repository-url>
+git clone https://github.com/M1230988967/DH-For-CC.git
 cd DH-For-CC
 
 # Windows
